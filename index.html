@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live-Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Weather-container">
+        <div class="header">
+            <input type="text" placeholder="Write your city name here" id="city" >
+            <button id="search" >Search</button>
+        </div>
+        <div class="weather-body">
+            <img src="" alt="" id="weather-image" >
+            <div class="country"></div>
+            <div class="temprature"></div>
+            <div class="description"></div>
+            <p class="pressure  description"></p>
+        </div>
+        <div class="location-not-found">
+            <h1>Sorry,Location not found!</h1>
+            <img src="assets/404.png" id="notfoundimgae" alt="">
+        </div>
+        <div class="weather-info">
+            <p class="raindrop">💧</p>
+            <p class="humidity"></p>
+            <p>Humidity</p>
+        </div>
+        <div class="wind-box">
+            <p class="wind">💨</p>
+            <p class="wind-speed"></p>
+            <p>Wind</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
